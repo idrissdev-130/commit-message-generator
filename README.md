@@ -8,6 +8,21 @@ Ce projet sert à apprendre les bases utiles d'un outil LLM réel : `subprocess`
 
 ## Installation
 
+Depuis GitHub, pour utiliser l'outil dans n'importe quel autre repo :
+
+```bash
+python -m pip install git+https://github.com/idrissdev-130/commit-message-generator.git
+```
+
+Puis, dans le repo où tu veux générer des messages de commit :
+
+```bash
+commit-msg-gen suggest
+commit-msg-gen install-hook
+```
+
+Pour développer ce projet en local :
+
 ```bash
 python -m venv .venv
 source .venv/bin/activate

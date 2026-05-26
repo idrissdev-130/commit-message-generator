@@ -1,3 +1,0 @@
-feat(cli): add commit message generator
-
-Generates Conventional Commit messages from staged git diffs using OpenAI.
