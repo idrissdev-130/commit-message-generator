@@ -1,0 +1,10 @@
+Commit message generator
+Un hook Git ou une commande CLI qui lit le diff stagé, l'envoie à un LLM et propose un message de commit au format Conventional Commits. L'utilisateur peut accepter, modifier ou régénérer.
+
+Ce que tu apprends
+Subprocess Python, structured outputs, gestion de la longueur des prompts (diff peut être énorme)
+
+Structure GitHub
+Package pip installable (pyproject.toml), badge "works with git hooks", screencast dans le README
+
+Outil que les devs utilisent vraiment — potentiel d'étoiles GitHub. Montre que tu penses developer experience, pas juste "ça marche".
